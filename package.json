@@ -1,0 +1,9 @@
+{
+  "name": "ecoems-2027",
+  "version": "0.3.0",
+  "private": true,
+  "description": "Plataforma de preparación ECOEMS 2027 - prototipo desplegable",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
